@@ -140,6 +140,7 @@ A curated list of awesome Swift frameworks, libraries and software. Inspired by 
 * [Net](https://github.com/nghialv/Net) - HttpRequest wrapper written in Swift.
 * [OAuthSwift](https://github.com/dongri/OAuthSwift) - Swift based OAuth library for iOS
 * [Moya](https://github.com/ashfurrow/Moya) - Network abstraction layer written in Swift
+* [Gabriel](https://github.com/sjapi/Gabriel) - HTTP client for iOS and macOS on top of libcurl, with HTTP/2, HTTP/3 and WebSockets.
 * [Just](https://github.com/JustHTTP/Just) - HTTP for Humans (python-requests style HTTP library)
 * [SocketIO-Kit](https://github.com/ricardopereira/SocketIO-Kit) - Socket.io iOS/OSX Client compatible with v1.0 and later
 * [SwiftWebSocket](https://github.com/tidwall/SwiftWebSocket) - High performance WebSocket client library for Swift.
